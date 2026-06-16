@@ -87,6 +87,14 @@ def calcular_frequencia(aulas_dadas, faltas):
     percentual = (presencas / aulas_dadas) * 100
     return round(percentual, 2)
 
+def situacao_final(media, frequencia):
+    if media >= 6 and frequencia >= 75:
+        return "✅ Aprovado"
+    elif frequencia < 75:
+        return "❌ Reprovado por falta"
+    else:
+        return "❌ Reprovado por nota"
+
 # ------------------------------------------------------------
 # ETAPA 3 — Branch de melhorias (você vai criar uma branch)
 # As funções abaixo são melhorias. Adicione na branch certa!
