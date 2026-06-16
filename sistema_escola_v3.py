@@ -82,6 +82,10 @@ def relatorio_aluno(aluno):
         print("Nota  : Não lançada")
     print("=========================")
 
+def calcular_frequencia(aulas_dadas, faltas):
+    presencas = aulas_dadas - faltas
+    percentual = (presencas / aulas_dadas) * 100
+    return round(percentual, 2)
 
 # ------------------------------------------------------------
 # ETAPA 3 — Branch de melhorias (você vai criar uma branch)
